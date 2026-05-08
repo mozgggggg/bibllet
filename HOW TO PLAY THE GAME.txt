@@ -1,0 +1,2 @@
+cpp_allegro_template-main\game\bin\Debug
+ YOU WILL FIND IT THERE

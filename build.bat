@@ -1,0 +1,1 @@
+g++ example_util_1.cpp AllegroUtil.cpp -o bin/program -Iallegro/include -Lallegro/lib -lallegro -lallegro_main -lallegro_primitives

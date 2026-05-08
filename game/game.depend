@@ -1,0 +1,30 @@
+# depslib dependency file v1.0
+1771609647 source:d:\maksimsivickis\cpp_allegro_template-main\cpp_allegro_template-main\game\platform.cpp
+
+1778258030 source:d:\maksimsivickis\cpp_allegro_template-main\cpp_allegro_template-main\game\example_engine_3.cpp
+	"engine.hpp"
+	<allegro5/allegro_primitives.h>
+	<cstddef>
+	<iostream>
+	<vector>
+	<cmath>
+	<allegro5/keyboard.h>
+	<allegro5/keycodes.h>
+	<random>
+
+1771614861 d:\maksimsivickis\cpp_allegro_template-main\cpp_allegro_template-main\game\engine.hpp
+	<allegro5/allegro_primitives.h>
+	<allegro5/color.h>
+	<allegro5/display.h>
+	<allegro5/events.h>
+	<allegro5/keyboard.h>
+	<allegro5/mouse.h>
+	<allegro5/system.h>
+	<allegro5/timer.h>
+	<cstddef>
+	<functional>
+
+1771613327 source:d:\maksimsivickis\cpp_allegro_template-main\cpp_allegro_template-main\game\engine.cpp
+	"engine.hpp"
+	<iostream>
+
